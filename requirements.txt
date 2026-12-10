@@ -1,0 +1,4 @@
+fastmcp==4.2.8
+fastmcp-slim==4.2.8
+httpx==0.29.0
+httpx2==2.18.1
